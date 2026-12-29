@@ -61,7 +61,6 @@ export const SbKnowledgeResourcesDS: DataSource = {
       type: "Text",
       column: "created_by",
       maxLength: 128,
-      optional: false,
     },
     {
       ...DefaultAttribute,
@@ -77,6 +76,15 @@ export const SbKnowledgeResourcesDS: DataSource = {
       name: "Updated At",
       type: "DateTime",
       column: "updated_at",
+      optional: false,
+    },
+    {
+      ...DefaultAttribute,
+      code: "updatedBy",
+      name: "Updated By",
+      type: "Text",
+      column: "updated_by",
+      maxLength: 128,
     },
     chunkCountAttr,
   ],

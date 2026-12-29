@@ -72,6 +72,22 @@ export const SbDomainsDS: DataSource = {
       maxLength: 128,
       optional: false,
     },
+    {
+      ...DefaultAttribute,
+      code: "updatedAt",
+      name: "Updated At",
+      type: "DateTime",
+      column: "updated_at",
+      optional: false,
+    },
+    {
+      ...DefaultAttribute,
+      code: "updatedBy",
+      name: "Updated By",
+      type: "Text",
+      column: "updated_by",
+      maxLength: 128,
+    },
   ],
 
   access: [{ roleCode: "admin", type: "Full" }],

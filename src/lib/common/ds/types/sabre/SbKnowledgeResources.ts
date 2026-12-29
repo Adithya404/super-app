@@ -5,5 +5,7 @@ export interface SbKnowledgeResources {
   domainId: string;
   createdBy?: string | null;
   createdAt?: Date | string | null;
+  updatedAt?: Date | string | null;
+  updatedBy?: string | null;
   chunkCount?: number;
 }

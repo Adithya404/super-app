@@ -134,5 +134,6 @@ main().catch((err) => {
 });
 
 function hashMigration(sql: string) {
-  return crypto.createHash("sha256").update(sql).digest("hex");
+  const normalized = sql.replace(/\r\n/g, "\n");
+  return crypto.createHash("sha256").update(normalized).digest("hex");
 }
